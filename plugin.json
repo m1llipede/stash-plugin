@@ -1,0 +1,18 @@
+{
+  "name": "stash",
+  "displayName": "Stash",
+  "version": "1.0.0",
+  "description": "Design systems, measured color palettes, fonts, DESIGN.md specs, SKILL.md workflows, shadcn themes, and 230+ MIT WebGL/3D/GSAP UI components from 1,500+ real websites.",
+  "author": {
+    "name": "PlayOptix",
+    "url": "https://stash.style"
+  },
+  "homepage": "https://stash.style",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Search Stash for a dark fintech website with a crisp accent, save its DESIGN.md, and install its shadcn theme",
+    "Find 5 SaaS pricing page references on Stash and generate a combined SKILL.md",
+    "Install the 3D scroll exploded espresso or bike assembly recipe from Stash Motion",
+    "Check WCAG 2.1 contrast for #FFFFFF on #FF3B7F and #0A0908 on #D4A64A using Stash"
+  ]
+}

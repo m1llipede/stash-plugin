@@ -1,0 +1,14 @@
+{
+  "name": "stash-marketplace",
+  "owner": {
+    "name": "PlayOptix",
+    "url": "https://stash.style"
+  },
+  "plugins": [
+    {
+      "name": "stash",
+      "source": "./",
+      "description": "Real-website DESIGN.md library, SKILL.md generator, shadcn themes, and 230+ MIT WebGL/3D/GSAP components via Stash MCP 2.0 (free, no key)."
+    }
+  ]
+}

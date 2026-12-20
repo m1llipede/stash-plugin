@@ -1,0 +1,18 @@
+{
+  "name": "stash",
+  "version": "1.0.0",
+  "description": "Real-website DESIGN.md library, SKILL.md generator, shadcn themes, and 230+ MIT WebGL/3D/GSAP components via Stash MCP 2.0 (free, no key).",
+  "author": {
+    "name": "PlayOptix",
+    "url": "https://stash.style"
+  },
+  "homepage": "https://stash.style",
+  "repository": "https://github.com/m1llipede/stash-plugin",
+  "license": "MIT",
+  "mcpServers": {
+    "stash": {
+      "type": "http",
+      "url": "https://stash.style/mcp"
+    }
+  }
+}
